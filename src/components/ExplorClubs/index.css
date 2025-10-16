@@ -1,0 +1,320 @@
+
+.explore-clubs-continar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20px;
+    width: 80%;
+}
+
+.image-button{
+    padding: 0px;
+    background: transparent;
+    cursor: pointer;
+    border: none;
+}
+
+.clubs-image{
+    width: 250px;
+    height: auto;
+    margin-right: 0px;
+    margin: 0px;
+}
+
+.vector20{
+    margin-top: 50px;
+    width: 60px;
+    height: 60px;
+}
+.vector-22-container{
+    display: flex;
+   justify-content: flex-end;
+    width: 73%;
+}
+.stemclub-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heading2{
+    font-size: 46px;
+    font-family: 'IBM plex Sans';
+    font-weight: Semibold;
+    margin-top: 0px;
+    margin-bottom: 40px;
+}
+
+.clubs{
+    display: flex;
+    flex-direction: row;
+    gap:0px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    position: relative;
+}
+.venka{
+  position: relative;
+  top:60px;
+  left: 10px;
+  padding: 0px;
+  margin: 0px;
+  z-index: 1;
+  width: 70px;
+}
+.greenvenka{
+  position: relative;
+  top:10px;
+  left: 10px;
+  padding: 0px;
+  margin: 0px;
+  z-index: 1;
+  width: 70px;
+}
+.clubs-boxes{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 288px;
+    height: 286px;
+    position: relative;
+    left: 40px;
+}
+.clubs-boxes2{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 345px;
+    height: 309px;
+}
+.clubs-boxes3{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 340px;
+    height: 322px;
+    position: relative;
+    left: 20px;
+}
+.clubs-boxes4{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 340px;
+    height: 322px;
+    position: relative;
+    right: 20px;
+}
+.target-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  margin-bottom: 40px;
+  height: 120px;
+}
+
+
+.circle {
+  position: absolute;
+  bottom: -17px; 
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(to bottom, #5dd787, #007bff);
+  border-radius: 50%;
+  z-index: 1;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Target image */
+.target-img {
+  position: relative;
+  width: 120px;
+  z-index: 2; 
+  top:-20px;
+}
+
+.heading3{
+    font-size: 28px;
+    font-family: 'IBM plex Sans';
+    font-weight: 500;
+    margin-bottom: 0px;
+}
+
+.descriation{
+    font-size: 18px;
+    font-family: 'IBM plex Sans';
+    color: rgba(0, 0, 0, 0.5);
+    font-weight:400;
+    margin-top: 10px;
+}
+.vector21{
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.community-container{
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.heading-container{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.leaders-container{
+    display: flex;
+    gap: 30px;
+
+}
+.about-leader{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+}
+
+.about-leader img{
+    width: 180px;
+    height: 180px;
+    margin-bottom: 0px;
+
+}
+
+.about-leader h3 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.about-leader p{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 0px;
+    font-family: 'IBM plex Sans';
+    color: rgba(0, 0, 0, 0.5);
+}
+
+
+
+
+
+#testimonialCarousel {
+  background-color: #fff;
+  padding: 40px 0;
+}
+
+
+.carousel-inner {
+  max-width: 1000px;
+  margin: 0 auto; /* center the slides horizontally */
+}
+
+/* 🧩 Each Carousel Item */
+.carousel-item {
+  transition: transform 0.6s ease-in-out; /* smooth slide */
+}
+
+/* 🖼️ Testimonial Image */
+.testimonial-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: rotate(-8deg); /* gives a fun tilt like your design */
+}
+
+/* ✨ Quote Mark */
+.quote-mark {
+  font-size: 3rem;
+  color: #0d6efd;
+  line-height: 1;
+}
+
+/* 🗣️ Testimonial Text */
+.carousel-item p {
+  color: #212529;
+  margin-bottom: 10px;
+}
+
+/* 👨‍🎨 Person’s Name */
+.carousel-item h5 {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* 🧑‍💻 Person’s Designation */
+.carousel-item .text-muted {
+  font-size: 0.9rem;
+}
+
+
+
+.carousel-control-prev-icon {
+  border-radius: 50%;
+  padding: 20px;
+  border: 3px solid #28a745; /* green border */
+  background-image: none; /* remove Bootstrap's default gray arrow */
+  position: relative;
+}
+
+
+.carousel-control-prev-icon::after {
+  content: "‹"; /* Unicode for left arrow */
+  color: #28a745; /* same green color as border */
+  font-size: 30px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  font-weight: bold;
+}
+
+.carousel-control-next-icon {
+  border-radius: 50%;
+  padding: 20px;
+  border: 3px solid #0d6efd; /* blue border */
+  background-image: none;
+  position: relative;
+}
+
+.carousel-control-next-icon::after {
+  content: "›"; /* Unicode for right arrow */
+  color: #0d6efd;
+  font-size: 30px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -55%);
+  font-weight: bold;
+}
+
+
+/* 📱 Responsive tweaks */
+@media (max-width: 768px) {
+  .carousel-inner {
+    text-align: center;
+  }
+
+  .testimonial-img {
+    margin-bottom: 20px;
+    transform: rotate(0deg);
+  }
+
+  .quote-mark {
+    font-size: 2.5rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,85 @@
+
+
+.guide-section {
+      width: 98%;
+      background-image: 
+        linear-gradient(to right, rgba(37, 99, 235, 0.85), rgba(126, 227, 71, 0.85)),
+        url('..//..//assets/city.png'); 
+      background-size: cover;
+      background-position: center;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px;
+      padding-left: 60px;
+      padding-bottom: 0px;
+        padding-top: 10px;
+    }
+
+
+
+
+.guidecontent {
+position: relative;
+z-index: 2;
+padding-left: 60px;
+
+}
+
+.guidecontent h2 {
+font-size: 32px;
+font-weight: 700;
+margin-bottom: 10px;
+}
+
+.guidecontent h1 {
+font-size: 28px;
+color: #7EE347;
+margin-bottom: 20px;
+font-weight: bold;
+}
+
+.guidecontent a {
+background-color: white;
+color: #0066cc;
+text-decoration: none;
+padding: 10px 20px;
+border-radius: 5px;
+font-weight: bold;
+display: inline-block;
+}
+
+.person {
+position: relative;
+z-index: 2;
+text-align: right;
+color: white;
+max-width: 45%;
+display: flex;
+justify-content: flex-end;
+}
+.g{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.person img {
+width: 250px;
+height: auto;
+border-radius: 10px;
+top: -60px;
+}
+
+.person p {
+margin: 10px 0;
+line-height: 1.4;
+}
+
+.g small{
+    color:rgba(0, 0, 0, 0.5);
+}
+.person .name {
+font-weight: bold;
+color: #0070F2;
+}

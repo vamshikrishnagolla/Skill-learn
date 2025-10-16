@@ -1,0 +1,74 @@
+.learn-big-continer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.front-page-bg-clubs{
+    background-image: url(..//../assets/FrameClubs.png);
+     margin: 0;
+  padding-top: 10px;
+  height: 100vh; 
+  width: 100vw;  
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;  
+  background-size: 100% 100%;
+    padding-bottom: 20px;
+    position: relative;
+}
+
+.learnimage{
+    width: 600px;
+    margin-top: 20px;
+}
+
+.learn-big-continer p{
+    color: #7EE347;
+    font-family: 'IBM Plex Mono';
+    font-weight: 500;
+    font-size: 20px;
+    font-style: Semibold;
+    gap: 5;
+    margin-top: 18px;
+    margin-bottom: 400px;
+}
+
+.vectorTop {
+  position: absolute;
+  bottom: -80px;   
+  right: 0;        
+  z-index: 2;
+  bottom: -1px;
+  display: flex;
+  justify-content: flex-end;
+  width: 50%;
+}
+
+.vectorTop img {
+  width: 100%;
+  height: auto;
+
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+}
+
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, rgba(37, 99, 235, 0.85), rgba(126, 227, 71, 0.85));
+  border-radius: 2px;
+}
+
+.nav-link.active {
+  color: #ffffff;
+}

@@ -1,0 +1,52 @@
+.why-join-section {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background: linear-gradient(to right, rgba(19, 75, 111, 1),rgba(62, 122, 97, 1),rgba(127, 191, 79, 1),rgba(137, 201, 79, 1));
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.why-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.why-title span {
+  color: #fff;
+}
+
+.why-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.why-card {
+  flex: 1;
+  min-width: 250px;
+  max-width: 320px;
+  color: white;
+}
+
+.why-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.why-card span {
+  color: #7EE347;
+  -webkit-background-clip: text;
+  
+  font-weight: 700;
+}
+
+.why-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #f1f1f1;
+}

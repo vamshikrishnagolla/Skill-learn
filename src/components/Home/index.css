@@ -1,0 +1,27 @@
+.front-page{
+    background-color: #ffffff;
+    height: 100%;
+    width: 100%;
+    padding-bottom: 10px;
+}
+
+.c{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.trusted-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+
+
+.trustad-compines{
+    width: 80%;
+    height: auto;
+}
+

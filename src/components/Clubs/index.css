@@ -1,0 +1,103 @@
+ @import url('https://fonts.googleapis.com/css?family=Caveat');
+
+.front-page{
+    background-color: #ffffff;
+    height: 100%;
+    width: 100%;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.c{
+  position: relative;
+}
+.club-categories-container {
+  font-family: 'IBM Plex Sans', sans-serif;
+  position: relative;
+  margin-bottom: 80px;
+}
+
+.category-heading {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+    width: 100%;
+  text-align: start;
+  gap: 80px;
+}
+
+/* Base category style */
+.category {
+  font-size: 18px;
+  color: #000;
+  font-weight: 400;
+}
+
+/* Highlight colors */
+.visual {
+  color: #7EE347;
+  font-family: 'Caveat';
+}
+
+.performing {
+  color: #2563eb;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.digital {
+  font-weight: 600;
+  color: #000;
+}
+
+.lifestyle {
+  color: #F59E0B;
+  font-weight: 700;
+}
+
+.professional {
+  color: #0E3B2E;
+  font-weight: 600;
+}
+
+.sports {
+  color: #007bff;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.tech {
+  color: #A855F7;
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 2px;
+}
+
+.h{
+    position: absolute;
+    bottom: -200px;
+    left: 160px;
+}
+
+
+.vectorr{
+  position: absolute;
+  top: 180px;
+  left: 250px;
+}
+
+.vectorr img{
+  width: 40px;
+}
+
+.vector25{
+  position: absolute;
+  right: -900px;
+  top: 60px;
+}
+

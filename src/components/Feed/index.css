@@ -1,0 +1,159 @@
+.slider-wrapper {
+  position: relative;
+  width: 80%;
+  margin: 60px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 120px;
+}
+
+
+.slider-card {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ 
+}
+
+
+.slider-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  padding: 30px 40px;
+  color: #0d1b2a;
+  max-width: 60%;
+  padding-left: 70px;
+}
+
+.slider-heading {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #0B435B;
+  font-style: solid;
+}
+
+.slider-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #7db6f5;
+  width: 550px;
+}
+.bg-green{
+    background-color: #8ce05e;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #000;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+ 
+  width: 120px;
+}
+
+.feature-item img {
+  width: 25px;
+  height: 25px;
+  
+}
+
+.explore-link {
+  background: #fff;
+  color: #0072ff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  width: fit-content;
+}
+
+.explore-link:hover {
+  background: #0072ff;
+  color: #fff;
+}
+
+
+.slider-image {
+  position: absolute;
+  right: 50px;
+  top: -18px;
+  bottom: 0;
+  height: 280px;
+  width: 300px;
+  object-fit: contain;
+  z-index: 1;
+}
+
+/* Member info positioned near bottom-left of the image */
+.member-info {
+  position: absolute;
+  right: 330px;
+  bottom: 10px;
+  text-align: left;
+}
+
+.member-green{
+    position: absolute;
+    right: 10px;
+}
+.member-name {
+  font-weight: 600;
+  color: #0072ff;
+  font-size: 14px;
+  margin:  0px;
+}
+
+.member-role {
+  font-size: 12px;
+  color: #444;
+}
+
+/* Outside navigation buttons */
+.arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 2px solid #4dee4d;
+  color: #4dee4d;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+
+
+.arrow-btn.prev {
+  left: -50px; 
+}
+
+.arrow-btn.next {
+  right: -50px; 
+  color: #0072ff;
+  border-color: #0072ff;
+}
